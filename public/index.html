@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Product Database</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+
+    h2 {
+      margin-top: 40px;
+    }
+
+    form {
+      margin-bottom: 20px;
+      padding: 10px;
+      border: 1px solid #ccc;
+    }
+
+    label {
+      display: block;
+      margin: 5px 0 2px;
+    }
+
+    input,
+    button {
+      margin: 5px 0;
+      padding: 5px;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 10px;
+      overflow: auto;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Product Database</h1>
+
+  <h2>Create Product</h2>
+  <form id="createProduct">
+  <!-- Sets up form with fields and submit button, assigns ids to use in script -->
+    <label>Product Name:</label><input type="text" id="createProductName" required>
+    <label>Price:</label><input type="number" id="createPrice" required>
+    <label>Store ID:</label><input type="number" id="createStoreID" required>
+    <label>Store Name:</label><input type="text" id="createStoreName" required>
+    <button type="submit">Create Product</button>
+  </form>
+
+  <h2>Get Product </h2>
+  <form id="getProduct">
+    <label>Product ID:</label><input type="text" id="getProductID" required>
+    <button type="submit">Fetch Product</button>
+  </form>
+
+  <h2>Update Product </h2>
+  <form id="updateProduct">
+    <label>Product ID:</label><input type="text" id="updateProductID" required>
+    <label>Product Name:</label><input type="text" id="updateProductName" required>
+    <label>Price:</label><input type="number" id="updatePrice" required>
+    <label>Store ID:</label><input type="number" id="updateStoreID" required>
+    <label>Store Name:</label><input type="text" id="updateStoreName" required>
+    <button type="submit">Update Product</button>
+  </form>
+
+  <h2>Delete Product</h2>
+  <form id="deleteProduct">
+    <label>Product ID:</label><input type="text" id="deleteProductID" required>
+    <button type="submit">Delete Product</button>
+  </form>
+
+  <h2>Response</h2>
+  <pre id="jsonOutput">{}</pre>
+<!-- External JavaScript file -->
+  <script src="script.js"> </script>
+</body>
+
+</html>
